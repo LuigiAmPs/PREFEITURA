@@ -1,0 +1,225 @@
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(177, 190, 235);
+    border-radius: 10px;
+    flex-wrap: wrap;
+    margin: auto auto 0 auto;
+    width: 95%;
+}
+
+/* Logo */
+.logo_div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+}
+
+.logo { width: 65px; }
+
+.logo_texto { 
+    font-weight: bold; 
+    font-size: 12px;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Histórico */
+.historico_div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+}
+.historico { width: 50px; }
+
+.historico_texto {
+    font-weight: bold; 
+    font-size: 12px;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Novo */
+.novo_div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    text-decoration: none;
+    color: inherit;
+}
+
+.novo_icon { 
+    width: 48px;
+}
+
+.novo_texto { 
+    font-weight: bold;
+    font-size: 12px;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Usuário */
+.user_div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.user_icon { 
+    width: 48px;
+}
+
+.user_texto { 
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Logout */
+.logout_div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 10%;
+    text-decoration: none;
+    color: inherit;
+    font-size: 16px;
+    text-align: center;
+}
+
+.logout_icon { 
+    width: 22px;
+}
+
+.logout_texto { 
+    font-weight: bold;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* Div info user */
+.info_div {
+    width: 95%;
+    margin: 1% auto 0 auto;
+    padding: 20px;
+    background-color: rgb(177, 190, 235);
+    border-radius: 10px;
+}
+
+/* Formulário */
+.info_div form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+/* CAMADA BRANCA */
+.fundo_form {
+    background-color:whitesmoke;
+    width: 95%;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+
+/* Linha nome + setor */
+.nome_setor_div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Posição setor + Setor label + Setor user */
+ .setor_pos_div{
+    margin-left: 60%; /* Posição definida pela div do nome*/
+ }
+
+ .setor_label{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.setor_user_div{
+    font-size: 20px;
+}
+
+ /* Nome Label + Nome User */
+.nome_label{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nome_user_div{
+    font-size: 20px;
+}
+
+/* Email div + Email Input*/
+.email_div {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.email_input {
+  padding:10px;
+   margin: 5px 0px 0px 10px;
+}
+
+/*tudo relacionado a senha*/
+ .senha_div {
+    display: flex;
+    align-items: center;
+}
+
+.senha_label{
+    font-size: 20px;
+    font-weight: bold;
+    padding-right: 5px;
+}
+
+.senha_input{
+  padding: 10px;
+  margin: 5px 0px 0px 10px;
+}
+
+.botaosenha {
+  margin-left: 5px;
+  padding: 5px 5px;
+  cursor: pointer;
+}
+
+
+/* Botão */
+.botao_alterar {
+    color: black;
+    font-weight: bold;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin:0;
+    background-color: rgb(76, 211, 76);
+    align-self: flex-end;
+    margin-top: 10px;
+    width: fit-content;
+    width: 200px;
+    font-size: 16px;
+}
+
+.botao_alterar:hover {
+    background-color: rgb(58, 146, 58);
+}

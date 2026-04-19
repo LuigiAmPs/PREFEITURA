@@ -1,0 +1,56 @@
+
+.fundologin {
+  background-color: rgb(177, 190, 235);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  height: auto; /* ajusta conforme o conteúdo */
+  margin: 0 auto;   /*centraliza na pagina*/
+  margin-top: 5%;
+  display: flex;
+  flex-direction: column;       /* organiza os elementos verticalmente */
+  align-items: center;          /* centraliza horizontal */
+  justify-content: center;      /* centraliza vertical dentro da div */
+}
+
+.login {
+  display: flex;
+  width: 100%;                  /* ocupa toda largura da div */
+  align-items: center;          /* centraliza inputs e botões */
+}
+
+input[type="text"], input[type="password"] {
+  width: 80%;                  /* deixa inputs maiores e uniformes */
+  padding: 8px;
+  margin: 5px 0;
+}
+
+.logo {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto; /* centraliza horizontalmente */
+}
+
+
+.botaosenha {
+  margin-left: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.botaoentrar {
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 15px auto 0 auto; /* centraliza horizontalmente e dá espaço acima */
+  display: block;            /* necessário para margin auto funcionar */
+}
+
+.botaoentrar:hover {
+  background-color: rgb(104, 142, 173); 
+}
